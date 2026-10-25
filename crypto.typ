@@ -46,14 +46,15 @@
   ]
 ]
 
-#custom-title("Research & Projects")[
+#custom-title("Research")[
   #project-heading(
     "From Ideal Clocks to Buildable Ones",
     project-url: "",
     stack: "Applied Cryptography, Model Checking, Blockchain Protocols",
   )[
-    - Currently starting research into using *model checking* techniques to compare realistic clock constructions with ideal ones used in blockchain bridges specified in the Universal Composability (UC) framework in collaboration with Input Output Global.
+    Currently starting research into using *model checking* techniques to compare realistic clock constructions with ideal ones used in blockchain bridges specified in the Universal Composability (UC) framework in collaboration with Input Output Global.
   ]
+
   #project-heading(
     "Threshold Signature Library and Wallet for Nano",
     project-url: "https://github.com/diogogomesaraujo/aokiji",
@@ -61,7 +62,11 @@
   )[
     - Implemented a library for *FROST threshold signing* on Nano, which is not natively supported by the protocol.
     - Built a desktop application for creating shared accounts and co-signing transactions remotely, hiding the peer-to-peer signing protocol behind a simple GUI.
+    - Presented at Inforum 2025.
   ]
+]
+
+#custom-title("Coursework")[
   #project-heading(
     "PoW Blockchain from Decentralized Auctions",
     project-url: "https://github.com/diogogomesaraujo/blocktion",

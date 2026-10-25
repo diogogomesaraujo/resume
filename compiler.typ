@@ -65,17 +65,6 @@
   - Implemented three garbage collection algorithms for binary search trees: Mark & Sweep, Mark & Compact, and Copying Collection.
   - Made a parser for a custom instruction set in OCaml and integrated it with C-based mutator and virtual-machine executables.
   ]
-
-  #project-heading(
-  "Fun, a Functional Language that Compiles to SECD",
-  project-url: "https://github.com/diogogomesaraujo/fun",
-  stack: "OCaml, Menhir, OCamlLex, λ-Calculus, SECD",
-  )[
-
-  - Translated an extended call-by-value λ-calculus into SECD instructions, implementing both the compiler and the stack-based abstract machine.
-  - Extended the language with pattern matching, recursive definitions, fixpoints and currying.
-  - Added a REPL and execution tracing to inspect compiled instructions and follow program evaluation.
-  ]
 ]
 
 #custom-title("Work Experience")[

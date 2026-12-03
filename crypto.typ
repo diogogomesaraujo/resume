@@ -52,7 +52,7 @@
     project-url: "",
     stack: "Applied Cryptography, Model Checking, Blockchain Protocols",
   )[
-    Currently starting research into using *model checking* techniques to compare realistic clock constructions with ideal ones used in blockchain bridges specified in the Universal Composability (UC) framework in collaboration with Input Output Global.
+    Currently doing research into using *model checking* techniques to compare realistic clock constructions with ideal ones used in blockchain defined in the Universal Composability (UC) framework and specifying it in Lean.
   ]
 
   #project-heading(
@@ -61,7 +61,7 @@
     stack: "Rust, Dalek (Ed25519), Tokio, Dioxus (WASM)",
   )[
     - Implemented a library for *FROST threshold signing* on Nano, which is not natively supported by the protocol.
-    - Built a desktop application for creating shared accounts and co-signing transactions remotely, hiding the peer-to-peer signing protocol behind a simple GUI.
+    - Built a desktop application for creating shared accounts and cosigning transactions remotely, hiding the peer-to-peer signing protocol behind a simple GUI.
     - Presented at Inforum 2025.
   ]
 ]
@@ -152,7 +152,7 @@
     - *Distributed Systems & Networking:* libp2p, QUIC, gRPC
     - *Systems & Concurrency:* UNIX, POSIX, OpenMP, STM, Tokio
     - *Tools & Infrastructure:* Git, Docker, Teleport, PostgreSQL, Raylib
-    - *Formal Methods & Testing:* Quint, Rocq, QuickCheck
+    - *Formal Methods & Testing:* Quint, Rocq, QuickCheck, Lean
     - *Web:* HTML5, CSS, Dioxus, Actix Web, Bonsai, Dream
     - *Spoken Languages:* Portuguese (Native), English (B2 First, Cambridge)
   ]

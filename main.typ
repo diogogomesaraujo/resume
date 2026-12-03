@@ -50,9 +50,9 @@
   #project-heading(
     "From Ideal Clocks to Buildable Ones",
     project-url: "",
-    stack: "Applied Cryptography, Model Checking, Blockchain Protocols",
+    stack: "Applied Cryptography, Formal Methods, Blockchain Protocols",
   )[
-    Currently starting research into using *model checking* techniques to compare realistic clock constructions with ideal ones used in blockchain bridge protocols specified in the Universal Composability (UC) framework in collaboration with Input Output Global.
+    Currently doing research into using *model checking* techniques to compare realistic clock constructions with ideal ones used in blockchain defined in the Universal Composability (UC) framework and specifying it in Lean.
   ]
 
   #project-heading(
@@ -79,11 +79,11 @@
   ]
 
   #project-heading(
-    "Distributed Systems Algorithms",
+    "Distributed Systems Protocols",
     project-url: "https://github.com/diogogomesaraujo",
     stack: "Rust, Tokio, Tonic (gRPC), TCP, Docker",
   )[
-    - Implemented distributed systems algorithms including *totally ordered multicast*, *token-ring mutual exclusion*, and *peer-to-peer anti-entropy aggregation*.
+    - Implemented distributed systems protocols including *totally ordered multicast*, *token-ring mutual exclusion*, and *peer-to-peer anti-entropy aggregation*.
     - Explored Lamport clocks, asynchronous communication, fault tolerance, and convergence in distributed networks through simulations and automated experiments deployed with Docker.
   ]
 ]
@@ -153,7 +153,7 @@
     - *Distributed Systems & Networking:* libp2p, QUIC, gRPC
     - *Systems & Concurrency:* UNIX, POSIX, OpenMP, STM, Tokio
     - *Tools & Infrastructure:* Git, Docker, Teleport, PostgreSQL, Raylib, Linux
-    - *Formal Methods & Testing:* Quint, Rocq, QuickCheck
+    - *Formal Methods & Testing:* Quint, Rocq, QuickCheck, Lean
     - *Web:* HTML5, CSS, Dioxus, Actix Web, Bonsai, Dream
     - *Spoken Languages:* Portuguese (Native), English (B2 First, Cambridge)
   ]

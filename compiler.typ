@@ -140,7 +140,7 @@
     - *Distributed Systems & Networking:* libp2p, QUIC, gRPC
     - *Systems & Concurrency:* UNIX, POSIX, OpenMP, STM, Tokio
     - *Tools & Infrastructure:* Git, Docker, Teleport, PostgreSQL, Raylib
-    - *Formal Methods & Testing:* Quint, Rocq, QuickCheck
+    - *Formal Methods & Testing:* Quint, Rocq, QuickCheck, Lean
     - *Web:* HTML5, CSS, Dioxus, Actix Web, Bonsai, Dream
     - *Spoken Languages:* Portuguese (Native), English (B2 First, Cambridge)
   ]

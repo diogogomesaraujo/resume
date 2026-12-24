@@ -48,11 +48,11 @@
 
 #custom-title("Research")[
   #project-heading(
-    "From Ideal Clocks to Buildable Ones",
+    "Formal Verification of UC protocols",
     project-url: "",
-    stack: "Applied Cryptography, Formal Methods, Blockchain Protocols",
+    stack: "Lean, Veil, Quint, TLA+",
   )[
-    Currently doing research into using *model checking* techniques to compare realistic clock constructions with ideal ones used in blockchain defined in the Universal Composability (UC) framework and specifying it in Lean.
+    Currently doing research on building a library for formal analysis (proofs and model checking) of protocols in Canetti's Universal Composability (UC) framework and using it to verify clock constructions in blockchain protocols.
   ]
 
   #project-heading(
@@ -96,7 +96,7 @@
     datetime(year: 2026, month: 1, day: 1),
     datetime(year: 2026, month: 4, day: 17),
   )[
-    - Maintained *IoT gateway microservices in Python* for communication with Distributed Energy Resources (DER).
+    - Maintained *IoT gateway microservices* for communication with Distributed Energy Resources (DER).
     - Deployed a *Zero Trust* setup (Teleport) giving secure remote access to every IoT device in the Power and Energy Systems lab.
   ]
 
@@ -155,6 +155,6 @@
     - *Tools & Infrastructure:* Git, Docker, Teleport, PostgreSQL, Raylib, Linux
     - *Formal Methods & Testing:* Quint, Rocq, QuickCheck, Lean
     - *Web:* HTML5, CSS, Dioxus, Actix Web, Bonsai, Dream
-    - *Spoken Languages:* Portuguese (Native), English (B2 First, Cambridge)
+    - *Spoken Languages:* Portuguese (Native), English (B2, Cambridge)
   ]
 ]

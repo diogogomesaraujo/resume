@@ -14,3 +14,11 @@
     - Built an *ETL pipeline* that cleans 8 elections' worth of messy government spreadsheets into one database, automatically checked against official totals and re-computed D'Hondt seats.
     - Designed a *star-schema warehouse* with drill-down to 3,000+ parishes, serving vote-swing analytics and *PostGIS* maps through an OCaml API and Bonsai UI.
   ]
+
+  #project-heading(
+    "Formal Verification of UC protocols",
+    project-url: "",
+    stack: "Applied Cryptography, Formal Methods, Blockchain Protocols",
+  )[
+    Currently doing research on building a library for formal analysis (proofs and model checking) of protocols in Canetti's Universal Composability (UC) framework and using it to verify clock constructions in blockchain protocols.
+  ]

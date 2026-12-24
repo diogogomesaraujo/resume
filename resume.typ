@@ -6,7 +6,7 @@
   right-margin: 0.3in,
   font: "New Computer Modern",
   font-size: 9.4pt,
-  personal-info-font-size: 10.5pt,
+  personal-info-font-size: 10pt,
   author-name: "",
   author-position: center,
   personal-info-position: center,
